@@ -1,0 +1,69 @@
+{
+  "cafe": {
+    "welcome": "Welcome back, {{name}}!",
+    "weeklyOverview": "Your weekly overview",
+    "overviewDescription": "Everything you need to keep your little cafe running smoothly.",
+    "viewMenu": "View menu",
+    "popularThisWeek": "Popular this week",
+    "popularDescription": "Choose from our most loved drinks and treats.",
+    "addToOrder": "Add to order",
+    "noOrders": "No orders yet",
+    "orderCount": "{{count}} items in your order"
+  },
+  "checkout": {
+    "orderPlaced": "Order placed",
+    "orderPlacedDescription": "Your order is confirmed and the kitchen has received it.",
+    "paymentApproved": "Payment approved",
+    "itemAdded": "{{item}} added to your order"
+  },
+  "errors": {
+    "paymentDeclined": "We couldn't process your payment. Check your details and try again.",
+    "itemUnavailable": "{{item}} is no longer available.",
+    "orderNotFound": "We couldn't find this order.",
+    "connectionLost": "Your order could not be updated. Check your connection and retry.",
+    "generic": "Something went wrong while placing your order."
+  },
+  "logs": {
+    "itemAdded": { "withName": "Added {{item}} to the order", "withoutName": "Added an item to the order" },
+    "quantityChanged": { "withName": "Changed the quantity of {{item}}", "withoutName": "Changed an item quantity" },
+    "checkoutStarted": "Started checkout",
+    "couponApplied": { "withCode": "Applied coupon {{code}}", "withoutCode": "Applied a coupon" }
+  },
+  "common": {
+    "orderUpdates": "Order updates",
+    "orderUpdatesDescription": "Recent changes to your order.",
+    "activityHistory": "Activity history",
+    "close": "Close",
+    "sendInvite": "Send invite",
+    "supportAgent": "Support agent",
+    "password": "Password",
+    "mainNavigation": "Main navigation",
+    "language": "Language",
+    "holidayHours": "Holiday hours",
+    "holidayHoursDescription": "We close early on December 24 and will be closed on December 25.",
+    "learnMore": "Learn more",
+    "allergenInformation": "Show allergen information",
+    "allergenDescription": "Contains dairy, gluten, or nuts. Ask our team about ingredient details.",
+    "newsletterTitle": "Good things, occasionally.",
+    "newsletterDescription": "Get seasonal specials and cafe news in your inbox.",
+    "emailAddress": "Email address",
+    "subscribe": "Subscribe",
+    "newsletterConsent": "By subscribing, you agree to receive occasional emails from us.",
+    "newsletterSuccess": "Thanks for signing up! Check your inbox.",
+    "newsletterPlaceholder": "you@example.com",
+    "privacyPolicy": "Privacy policy",
+    "copyright": "© 2026 Locale Café. All rights reserved.",
+    "openTodayHours": "Open today: 7:00 AM–6:00 PM",
+    "noRecentOrders": "You have no recent orders. Your next favorite is waiting.",
+    "recentOrders": "Recent orders",
+    "viewOrderHistory": "View order history",
+    "orderDate": "Order date",
+    "orderStatus": "Status",
+    "orderTotal": "Total",
+    "orderNumber": "Order {{number}}",
+    "statusReady": "Ready",
+    "statusPreparing": "Preparing",
+    "price": "${{amount}}",
+    "dateExample": "November 28, 2026"
+  }
+}

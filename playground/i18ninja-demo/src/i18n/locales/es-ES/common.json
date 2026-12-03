@@ -1,0 +1,26 @@
+{
+  "cafe": {
+    "welcome": "¡Bienvenido de nuevo, {{name}}!",
+    "weeklyOverview": "Tu resumen semanal",
+    "viewMenu": "Ver menú",
+    "popularThisWeek": "Lo más popular esta semana"
+  },
+  "checkout": {
+    "orderPlaced": "Pedido realizado"
+  },
+  "errors": {
+    "paymentDeclined": "No se pudo procesar el pago. Revisa los datos e inténtalo de nuevo."
+  },
+  "logs": {
+    "itemAdded": { "withName": "{{item}} se añadió al pedido" },
+    "checkoutStarted": "Se inició el pago"
+  },
+  "common": {
+    "orderUpdates": "Actualizaciones del pedido",
+    "activityHistory": "Historial de actividad",
+    "close": "Cerrar",
+    "supportAgent": "Agente de soporte",
+    "password": "Contraseña",
+    "language": "Idioma"
+  }
+}
