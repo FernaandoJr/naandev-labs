@@ -64,16 +64,3 @@ footer a { margin-left: 8px; color: inherit; }
 .message-columns ul { margin: 0; padding-left: 18px; }
 .message-columns li { margin: 8px 0; }
 @media (max-width: 700px) { .page { padding: 0 18px; } .topbar { gap: 12px; } nav { display: none; } .hero { padding: 32px 24px; min-height: auto; } h1 { font-size: 34px; } .hero-art { font-size: 90px; } .cards { grid-template-columns: 1fr; } footer { gap: 12px; flex-direction: column; } }
-
-@media (max-width: 700px) {
-  .newsletter { flex-direction: column; align-items: stretch; padding: 24px; }
-  .newsletter form { min-width: 0; }
-  .section-heading { gap: 12px; }
-  th, td { padding: 10px 8px; }
-}
-@media (max-width: 400px) {
-  .message-preview .section-heading { flex-wrap: wrap; }
-  .form-row { flex-wrap: wrap; }
-  .form-row input { flex-basis: 100%; }
-  th, td { padding: 8px 5px; }
-}
