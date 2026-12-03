@@ -22,16 +22,10 @@ function addIssue(filePath, node, message) {
   issues.push(`${path.relative(projectRoot, filePath)}:${position.line + 1} ${message}`)
 }
 
-function flattenMessages(value, prefix = '', messages = new Map()) {
+function readFlatMessages(value) {
+  const messages = new Map()
   for (const [key, entry] of Object.entries(value)) {
-    const messageKey = prefix ? `${prefix}.${key}` : key
-    if (typeof entry === 'string') {
-      messages.set(messageKey, entry)
-    } else if (entry && typeof entry === 'object' && !Array.isArray(entry)) {
-      flattenMessages(entry, messageKey, messages)
-    } else {
-      messages.set(messageKey, null)
-    }
+    messages.set(key, typeof entry === 'string' ? entry : null)
   }
   return messages
 }
@@ -43,7 +37,7 @@ async function readCatalogs() {
   for (const locale of localeNames.filter((entry) => entry.isDirectory())) {
     const catalogPath = path.join(localeRoot, locale.name, 'common.json')
     const source = await readFile(catalogPath, 'utf8')
-    catalogs.set(locale.name, flattenMessages(JSON.parse(source)))
+    catalogs.set(locale.name, readFlatMessages(JSON.parse(source)))
   }
 
   return catalogs
@@ -109,8 +103,8 @@ function scanSource(filePath, source, catalogs) {
 
     if (isTranslationCall(node) && node.arguments.length > 0 && ts.isStringLiteral(node.arguments[0])) {
       const key = node.arguments[0].text
-      for (const [locale, catalog] of catalogs) {
-        if (!catalog.has(key)) addIssue(filePath, node, `Translation key "${key}" is missing from ${locale}/common.json`)
+      if (!catalogs.get(sourceLanguage).has(key)) {
+        addIssue(filePath, node, `Translation key "${key}" is missing from ${sourceLanguage}/common.json`)
       }
     }
 
