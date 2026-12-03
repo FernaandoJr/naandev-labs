@@ -16,5 +16,6 @@ Use an internationalization library that fits the project's framework and follow
 - Use locale-aware formatting for dates, numbers, currencies, and plural forms when relevant.
 - Configure clear development warnings for missing translations, including the active language and key.
 - Use one translation function throughout the application. Do not add wrappers, aliases, or duplicate translation helpers.
+- If the project has TypeScript installed, run `node <i18ninja>/scripts/check-i18n.mjs` with the project's source and locale paths. Otherwise, scan for hardcoded UI text and missing catalog keys manually.
 
 Before finishing, search for hardcoded user-visible text and missing keys in every supported language. Fix omissions and check that translated text reads naturally and fits the UI.
