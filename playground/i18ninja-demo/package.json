@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "check:i18n": "node ../../skills/i18ninja/scripts/check-i18n.mjs --root=. --src=src --locales=src/i18n/locales --source-locale=en-US",
     "preview": "vite preview"
   },
   "dependencies": {
