@@ -16,6 +16,6 @@ Use an internationalization library that fits the project's framework and follow
 - Use locale-aware formatting for dates, numbers, currencies, and plural forms when relevant.
 - Configure clear development warnings for missing translations, including the active language and key.
 - Use one translation function throughout the application. Do not add wrappers, aliases, or duplicate translation helpers.
-- If the project has TypeScript installed, run the checker directly with Node and pass the project's root, source, locale, and source-language paths. Otherwise, scan for hardcoded UI text and missing catalog keys manually.
+- Run the Node checker for JavaScript/TypeScript, JSX/TSX, HTML, Vue, or Svelte projects, passing paths from the project structure. For other UI formats, or when TypeScript is unavailable for JavaScript/TypeScript parsing, manually audit hardcoded UI text and missing catalog keys.
 
 Before finishing, search for hardcoded user-visible text and missing keys in every supported language. Fix omissions and check that translated text reads naturally and fits the UI.
