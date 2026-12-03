@@ -15,5 +15,6 @@ Use an internationalization library that fits the project's framework and follow
 - Preserve the source meaning and useful detail. Long text may be shortened if it stays clear and specific. Never replace it with vague filler.
 - Use locale-aware formatting for dates, numbers, currencies, and plural forms when relevant.
 - Configure clear development warnings for missing translations, including the active language and key.
+- Use one translation function throughout the application. Do not add wrappers, aliases, or duplicate translation helpers.
 
 Before finishing, search for hardcoded user-visible text and missing keys in every supported language. Fix omissions and check that translated text reads naturally and fits the UI.
