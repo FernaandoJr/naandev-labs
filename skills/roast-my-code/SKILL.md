@@ -126,6 +126,25 @@ architecture problem.
 Prefer a small number of high-confidence findings over exhaustive low-value
 comments. Stop when no meaningful issue remains.
 
+## Verdict
+
+Choose the verdict based on merge readiness. Assess the severity of each finding
+and whether its impact requires a fix before merge. A high-severity finding can
+be deferred when the evidence supports merging safely. Finding count alone
+never determines the verdict.
+
+- 🗿 **Solid (Approve)** — No meaningful findings within the reviewed scope.
+- 🤨 **It works, allegedly (Approve with concerns)** — There are meaningful
+  findings, and their fixes can be deferred.
+- 💀 **It's cooked (Request changes)** — At least one confirmed finding needs
+  a fix before merge. Cite the finding and explain the impact of deferring it.
+- 😭 **Who approved this? (Needs investigation)** — Evidence needed to judge
+  merge readiness is missing. Name the check that would settle the question
+  and how its result could change the verdict.
+
+Give a one-sentence justification for the verdict. List only confirmed findings
+that require a fix before merge under Blockers.
+
 ## Output
 
 Keep the report short and prioritize high-value findings:
@@ -134,7 +153,7 @@ Keep the report short and prioritize high-value findings:
 ## Review Summary
 
 - Scope:
-- Verdict: 🗿 Solid (Approve) | 🤨 It works, allegedly (Approve with concerns) | 💀 It's cooked (Request changes) | 😭 Who approved this? (Needs investigation)
+- Verdict: [label and one-sentence justification]
 - Blockers:
 - Main risks:
 - Validation:
