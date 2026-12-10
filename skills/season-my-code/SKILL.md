@@ -36,9 +36,6 @@ codebase.
   refactor will touch, and leave it intact.
 - Record the initial validation state and distinguish pre-existing failures from
   failures introduced by this work.
-- When practical, record a baseline for relevant metrics such as test, lint,
-  typecheck, and build duration, changed-file count, added and removed lines,
-  and bundle size when the change can affect it.
 
 ### 2. Diagnose before editing
 
@@ -157,38 +154,5 @@ new user decision, stop at a safe boundary and explain exactly what is needed.
 
 ## Final report
 
-Keep the handoff concise:
-
-```markdown
-## Refactor Summary
-
-- Scope:
-- Changes:
-- Validation:
-- Remaining risks:
-- Files changed:
-```
-
-State clearly whether the work is complete, partially complete, or blocked.
-
-When metrics were captured, include a concise comparison:
-
-```markdown
-## Before / After
-
-| Metric | Before | After | Change |
-|---|---:|---:|---:|
-| Files changed | — | — | — |
-| Lines added | — | — | — |
-| Lines removed | — | — | — |
-| Tests | — | — | — |
-| Lint | — | — | — |
-| Typecheck | — | — | — |
-| Build | — | — | — |
-| Bundle | — | — | — |
-```
-
-Measure only metrics relevant to the change. Do not claim a meaningful
-performance improvement from small noisy differences. Report test, lint, build,
-and runtime measurements separately, and report bundle size only when generated
-output can be affected.
+Briefly summarize the main changes and the validation results. Mention any
+remaining risks or blockers that affect the outcome.

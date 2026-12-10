@@ -24,7 +24,7 @@ The skill also includes a Node checker for hardcoded UI text, missing keys, inco
 
 ### season-my-code
 
-`season-my-code` is the execution counterpart to `roast-my-code`. It diagnoses the requested scope, proposes a structural redesign, applies approved refactors in validated steps, removes redundant comments, preserves behavior, and reports before/after validation metrics.
+`season-my-code` is the execution counterpart to `roast-my-code`. It diagnoses the requested scope, proposes a structural redesign, applies approved refactors in validated steps, removes redundant comments, preserves behavior, and summarizes the changes and validation results.
 
 ## Install a skill
 
