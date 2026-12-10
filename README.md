@@ -10,7 +10,7 @@ This repository is a growing collection of focused instructions and tools for re
 | --- | --- |
 | [`i18ninja`](skills/i18ninja/SKILL.md) | Implementing or auditing application internationalization. |
 | [`roast-my-code`](skills/roast-my-code/SKILL.md) | Rigorous, evidence-based code quality reviews without modifying files. |
-| [`unroast-my-code`](skills/unroast-my-code/SKILL.md) | Planning, executing, and validating structural codebase refactors. |
+| [`season-my-code`](skills/season-my-code/SKILL.md) | Planning, executing, and validating structural codebase refactors. |
 
 ### i18ninja
 
@@ -22,9 +22,9 @@ The skill also includes a Node checker for hardcoded UI text, missing keys, inco
 
 `roast-my-code` performs a strict review of a diff, branch, selected files, or codebase. It focuses on structural regressions, spaghetti logic, weak boundaries, obsolete abstractions, maintainability risks, and missed simplifications. It reports evidence-based findings without modifying files.
 
-### unroast-my-code
+### season-my-code
 
-`unroast-my-code` is the execution counterpart to `roast-my-code`. It diagnoses the requested scope, proposes a structural redesign, applies approved refactors in validated steps, removes redundant comments, preserves behavior, and reports before/after validation metrics.
+`season-my-code` is the execution counterpart to `roast-my-code`. It diagnoses the requested scope, proposes a structural redesign, applies approved refactors in validated steps, removes redundant comments, preserves behavior, and reports before/after validation metrics.
 
 ## Install a skill
 
@@ -62,7 +62,7 @@ Other UI formats and text assembled dynamically from APIs need a manual audit. T
 
 [`playground/i18ninja-demo`](playground/i18ninja-demo) is a deliberately imperfect café app for trying the skill against realistic translation issues. Its incomplete and inconsistent localization data is intentional.
 
-[`playground/roast-demo`](playground/roast-demo) is a deliberately messy TypeScript operations dashboard for testing [`roast-my-code`](skills/roast-my-code/SKILL.md) and [`unroast-my-code`](skills/unroast-my-code/SKILL.md). It contains realistic cross-module maintainability problems, weak tests, obsolete helpers, duplicated domain rules, and staged validation commands.
+[`playground/roast-demo`](playground/roast-demo) is a deliberately messy TypeScript operations dashboard for testing [`roast-my-code`](skills/roast-my-code/SKILL.md) and [`season-my-code`](skills/season-my-code/SKILL.md). It contains realistic cross-module maintainability problems, weak tests, obsolete helpers, duplicated domain rules, and staged validation commands.
 
 ### Try a skill through a test PR
 

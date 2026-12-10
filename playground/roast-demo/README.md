@@ -1,7 +1,7 @@
 # Operations Center demo
 
 This is a deliberately imperfect order-operations dashboard for exercising
-`roast-my-code` and `unroast-my-code`.
+`roast-my-code` and `season-my-code`.
 
 The project is intentionally small enough to understand but realistic enough to
 contain structural problems across modules. It includes order processing,
@@ -36,7 +36,7 @@ Do not modify files.
 Then use the findings to drive a staged refactor:
 
 ```text
-Use $unroast-my-code to refactor playground/roast-demo based on the
+Use $season-my-code to refactor playground/roast-demo based on the
 approved review. Preserve behavior and validate each area before continuing.
 ```
 

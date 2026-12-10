@@ -1,11 +1,11 @@
 ---
-name: unroast-my-code
+name: season-my-code
 description: Diagnose and safely refactor diffs, branches, files, or codebases by removing structural complexity, duplicated logic, spaghetti branching, weak boundaries, and obsolete abstractions. Use when the user wants code quality problems fixed, a codebase untangled, or a structural refactor executed. Preserve behavior and validate every change.
 disable-model-invocation: true
 argument-hint: "[scope: diff, branch, files, or codebase]"
 ---
 
-# Untangle Codebase
+# Season My Code
 
 Diagnose the requested scope as a rigorous code-quality review, redesign the
 implementation from first principles, execute the approved refactor, and verify
@@ -32,8 +32,8 @@ codebase.
 - Read local instructions, project documentation, and relevant stack conventions.
 - Inspect `git status`, the current diff, recent history, and available tests,
   lint, typecheck, and build commands.
-- Preserve existing user changes. Do not reset, discard, overwrite, or hide
-  unrelated work.
+- Identify work outside the requested scope, including edits in files the
+  refactor will touch, and leave it intact.
 - Record the initial validation state and distinguish pre-existing failures from
   failures introduced by this work.
 - When practical, record a baseline for relevant metrics such as test, lint,
@@ -86,6 +86,8 @@ remove comments that merely restate the implementation.
 ### 4. Execute the approved design
 
 - Make focused changes in coherent steps.
+- Rewrite, replace, or remove code as needed within the requested scope,
+  including code introduced by the current diff.
 - Keep each concept in its canonical owner.
 - Update the current model and its callers instead of preserving obsolete shapes
   through adapters, merge helpers, patch layers, or compatibility wrappers.
@@ -146,7 +148,7 @@ Finish only when:
 - the approved structural problems are addressed;
 - typical changes have a clearer canonical home;
 - unnecessary special cases and obsolete compatibility paths are gone;
-- no unrelated files were changed;
+- no out-of-scope edits were altered, including in files touched by the refactor;
 - validation results are known and reported;
 - intended behavior is preserved, apart from explicitly requested changes.
 
