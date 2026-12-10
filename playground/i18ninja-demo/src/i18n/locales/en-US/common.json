@@ -14,7 +14,15 @@
     "orderPlaced": "Order placed",
     "orderPlacedDescription": "Your order is confirmed and the kitchen has received it.",
     "paymentApproved": "Payment approved",
-    "itemAdded": "{{item}} added to your order"
+    "itemAdded": "{{item}} added to your order",
+    "goToCheckout": "Go to checkout",
+    "title": "Finish your order",
+    "pickupTitle": "Choose pickup time",
+    "pickupDescription": "We will have everything ready when you arrive.",
+    "paymentTitle": "Payment details",
+    "paymentDescription": "Your card will only be charged after you place the order.",
+    "placeOrder": "Place order",
+    "yourOrder": "Your order"
   },
   "errors": {
     "paymentDeclined": "We couldn't process your payment. Check your details and try again.",
@@ -24,10 +32,19 @@
     "generic": "Something went wrong while placing your order."
   },
   "logs": {
-    "itemAdded": { "withName": "Added {{item}} to the order", "withoutName": "Added an item to the order" },
-    "quantityChanged": { "withName": "Changed the quantity of {{item}}", "withoutName": "Changed an item quantity" },
+    "itemAdded": {
+      "withName": "Added {{item}} to the order",
+      "withoutName": "Added an item to the order"
+    },
+    "quantityChanged": {
+      "withName": "Changed the quantity of {{item}}",
+      "withoutName": "Changed an item quantity"
+    },
     "checkoutStarted": "Started checkout",
-    "couponApplied": { "withCode": "Applied coupon {{code}}", "withoutCode": "Applied a coupon" }
+    "couponApplied": {
+      "withCode": "Applied coupon {{code}}",
+      "withoutCode": "Applied a coupon"
+    }
   },
   "common": {
     "orderUpdates": "Order updates",
@@ -39,6 +56,13 @@
     "password": "Password",
     "mainNavigation": "Main navigation",
     "language": "Language",
+    "menu": "Menu",
+    "backToMenu": "Back to menu",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "total": "Total",
+    "orderNumberLabel": "Order",
+    "itemCount": "{{count}} items",
     "holidayHours": "Holiday hours",
     "holidayHoursDescription": "We close early on December 24 and will be closed on December 25.",
     "learnMore": "Learn more",
@@ -63,7 +87,54 @@
     "orderNumber": "Order {{number}}",
     "statusReady": "Ready",
     "statusPreparing": "Preparing",
+    "statusDelivered": "Delivered",
+    "statusCancelled": "Cancelled",
     "price": "${{amount}}",
     "dateExample": "November 28, 2026"
+  },
+  "menu": {
+    "allItems": "All items",
+    "drinks": "Drinks",
+    "bakery": "Bakery",
+    "cappuccino": "Cappuccino",
+    "cappuccinoDetail": "Espresso with steamed milk",
+    "blueberryMuffin": "Blueberry muffin",
+    "blueberryMuffinDetail": "Baked fresh every morning",
+    "icedMatcha": "Iced matcha",
+    "icedMatchaDetail": "Ceremonial green tea over ice",
+    "cardamomRoll": "Cardamom roll",
+    "cardamomRollDetail": "Soft, warm and lightly spiced",
+    "citrusCake": "Citrus cake",
+    "citrusCakeDetail": "Bright lemon cake with glaze",
+    "coldBrew": "Cold brew",
+    "coldBrewDetail": "Slow-steeped for a smooth finish"
+  },
+  "account": {
+    "title": "Welcome back, {{name}}",
+    "description": "Your orders, rewards and favorite things in one place.",
+    "ordersDescription": "A quick look at your latest visits.",
+    "rewardsTitle": "Café rewards",
+    "rewardsDescription": "You are close to your next free drink.",
+    "pointsToNext": "{{count}} points to go",
+    "redeem": "View rewards"
+  },
+  "operations": {
+    "title": "Operations desk",
+    "description": "Keep service moving and help every guest feel looked after.",
+    "exportReport": "Export report",
+    "openTickets": "Open tickets",
+    "avgResponse": "Average response",
+    "languagesActive": "Languages active",
+    "ticketQueue": "Support queue",
+    "ticketDescription": "Requests that need a human hand.",
+    "viewAll": "View all tickets",
+    "ticket": "Ticket",
+    "customer": "Customer",
+    "priority": "Priority",
+    "status": "Status",
+    "assignee": "Assignee",
+    "translationAlertTitle": "Translation coverage needs attention",
+    "translationAlertDescription": "French is active but 42 customer-facing messages still fall back to English.",
+    "reviewCatalog": "Review catalog"
   }
 }

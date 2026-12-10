@@ -1,0 +1,15 @@
+{
+  "cafe": {
+    "welcome": "Bon retour, {{name}} !",
+    "viewMenu": "Voir le menu",
+    "addToOrder": "Ajouter"
+  },
+  "common": {
+    "language": "Langue",
+    "recentOrders": "Commandes récentes",
+    "close": "Fermer"
+  },
+  "checkout": {
+    "orderPlaced": "Commande confirmée"
+  }
+}
