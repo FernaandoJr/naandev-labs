@@ -11,12 +11,22 @@ The collection takes inspiration from [Matt Pocock's skills repository](https://
 | Skill | Use it for |
 | --- | --- |
 | [`i18ninja`](skills/i18ninja/SKILL.md) | Implementing or auditing application internationalization. |
+| [`roast-my-code`](skills/roast-my-code/SKILL.md) | Rigorous, evidence-based code quality reviews without modifying files. |
+| [`unroast-my-code`](skills/unroast-my-code/SKILL.md) | Planning, executing, and validating structural codebase refactors. |
 
 ### i18ninja
 
 `i18ninja` helps an agent internationalize an application using the project's framework and conventions. It guides the agent to keep locale files flat, use semantic keys, reuse translations, cover every user-visible string, format locale-specific values, and report missing translations during development.
 
 The skill also includes a Node checker for hardcoded UI text, missing keys, incomplete locale catalogs, and nested translation data.
+
+### roast-my-code
+
+`roast-my-code` performs a strict review of a diff, branch, selected files, or codebase. It focuses on structural regressions, spaghetti logic, weak boundaries, obsolete abstractions, maintainability risks, and missed simplifications. It reports evidence-based findings without modifying files.
+
+### unroast-my-code
+
+`unroast-my-code` is the execution counterpart to `roast-my-code`. It diagnoses the requested scope, proposes a structural redesign, applies approved refactors in validated steps, removes redundant comments, preserves behavior, and reports before/after validation metrics.
 
 ## Install a skill
 
